@@ -1,0 +1,13 @@
+﻿ /* style.css */
+body.landscape {
+    writing-mode: horizontal-tb;
+    overflow-x: auto;
+    min-width: 100vw;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+  }
+  
+  .navbar-brand, h1, h2 {
+    font-weight: bold;
+  }
+  
